@@ -1,5 +1,26 @@
 [
   {
+    "id": "jeju_0000004506",
+    "airline": "제주항공",
+    "airline_code": "JEJU",
+    "title": "겨울 홋카이도 2색 도시 특가",
+    "subtitle": "삿포로,.하코다테 최대 15% 할인",
+    "badge_text": "삿포로,.하코다테 최대 15% 할인",
+    "detail_url": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004506",
+    "image_url": "https://static.jejuair.net/cms/images/event_scrn/20261125174952217.jpg",
+    "promo_start": "2026-11-30",
+    "promo_end": "2026-12-07",
+    "travel_period": "2026.11.30 ~ 2026.12.07",
+    "is_international": 1,
+    "region_category": "일본",
+    "destinations": "삿포로, 홋카이도, 하코다테",
+    "status": "ING",
+    "is_featured": 1,
+    "view_count": 0,
+    "created_at": "2026-11-30T13:53:46.685168+09:00",
+    "updated_at": "2026-11-30T13:53:47.881642+09:00"
+  },
+  {
     "id": "tway_2644",
     "airline": "티웨이항공",
     "airline_code": "TWAY",
@@ -18,7 +39,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-23T12:19:47.914363+09:00",
-    "updated_at": "2026-11-30T08:27:15.587189+09:00"
+    "updated_at": "2026-11-30T13:53:54.322388+09:00"
   },
   {
     "id": "jeju_0000004448",
@@ -39,7 +60,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-23T12:19:42.012742+09:00",
-    "updated_at": "2026-11-30T08:27:12.639573+09:00"
+    "updated_at": "2026-11-30T13:53:47.885700+09:00"
   },
   {
     "id": "tway_2645",
@@ -60,7 +81,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-20T10:29:22.938066+09:00",
-    "updated_at": "2026-11-30T08:27:15.588911+09:00"
+    "updated_at": "2026-11-30T13:53:54.325081+09:00"
   },
   {
     "id": "tway_2640",
@@ -102,7 +123,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-12T13:42:44.019404+09:00",
-    "updated_at": "2026-11-30T08:27:15.590713+09:00"
+    "updated_at": "2026-11-30T13:53:54.329134+09:00"
   },
   {
     "id": "jeju_0000004411",
@@ -144,6 +165,6 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-16T11:27:50.659493+09:00",
-    "updated_at": "2026-11-30T08:27:15.589951+09:00"
+    "updated_at": "2026-11-30T13:53:54.327472+09:00"
   }
 ]
