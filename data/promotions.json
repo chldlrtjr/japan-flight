@@ -18,7 +18,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-30T13:53:46.685168+09:00",
-    "updated_at": "2026-11-30T13:53:47.881642+09:00"
+    "updated_at": "2026-12-01T01:21:52.006375+09:00"
   },
   {
     "id": "tway_2644",
@@ -39,7 +39,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-23T12:19:47.914363+09:00",
-    "updated_at": "2026-11-30T13:53:54.322388+09:00"
+    "updated_at": "2026-12-01T01:21:57.079548+09:00"
   },
   {
     "id": "jeju_0000004448",
@@ -60,49 +60,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-23T12:19:42.012742+09:00",
-    "updated_at": "2026-11-30T13:53:47.885700+09:00"
-  },
-  {
-    "id": "tway_2645",
-    "airline": "티웨이항공",
-    "airline_code": "TWAY",
-    "title": "국제선 겨울 시즌 특가",
-    "subtitle": "내년 1월까지 출발, 최대 25% 즉시 할인",
-    "badge_text": "특가 프로모션",
-    "detail_url": "https://www.trinityairways.com/app/promotion/event/retrieve/fKWMYpZOKLMsR9lux_iDwQ==/being/n",
-    "image_url": "https://contents-image.trinityairways.com/contents/2026/1118/dd2d900b-9611-4361-bad7-5435b5d9a06f.png",
-    "promo_start": "2026-11-20",
-    "promo_end": "2026-11-30",
-    "travel_period": "2026-11-20 ~ 2026-11-30",
-    "is_international": 1,
-    "region_category": "일본",
-    "destinations": "도쿄, 나리타, 오사카, 간사이, 후쿠오카, 삿포로, 나고야, 오키나와, 구마모토, 사가, 고베",
-    "status": "ING",
-    "is_featured": 1,
-    "view_count": 0,
-    "created_at": "2026-11-20T10:29:22.938066+09:00",
-    "updated_at": "2026-11-30T13:53:54.325081+09:00"
-  },
-  {
-    "id": "tway_2640",
-    "airline": "티웨이항공",
-    "airline_code": "TWAY",
-    "title": "지금, 제주를 만나다",
-    "subtitle": "제주행 국내선 최대 2만원 할인",
-    "badge_text": "특가 프로모션",
-    "detail_url": "https://www.trinityairways.com/app/promotion/event/retrieve/cMU_aF4suGXWtKU-sVfp8A==/being/n",
-    "image_url": "https://contents-image.trinityairways.com/contents/2026/1112/1dc72997-b6e0-430b-9728-a25c7eda5779.png",
-    "promo_start": "2026-11-13",
-    "promo_end": "2026-11-30",
-    "travel_period": "2026-11-13 ~ 2026-11-30",
-    "is_international": 1,
-    "region_category": "일본",
-    "destinations": "사가",
-    "status": "ING",
-    "is_featured": 1,
-    "view_count": 0,
-    "created_at": "2026-11-13T06:13:16.226737+09:00",
-    "updated_at": "2026-11-18T12:13:00.270299+09:00"
+    "updated_at": "2026-12-01T01:21:52.009577+09:00"
   },
   {
     "id": "tway_2636",
@@ -123,28 +81,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-12T13:42:44.019404+09:00",
-    "updated_at": "2026-11-30T13:53:54.329134+09:00"
-  },
-  {
-    "id": "jeju_0000004411",
-    "airline": "제주항공",
-    "airline_code": "JEJU",
-    "title": "일본 긴급연차! 항공권&호텔 할인",
-    "subtitle": "제주항공 X 클룩",
-    "badge_text": "제주항공 X 클룩",
-    "detail_url": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004411",
-    "image_url": "https://static.jejuair.net/cms/images/event_scrn/20261023140648065.jpg",
-    "promo_start": "2026-11-02",
-    "promo_end": "2026-11-30",
-    "travel_period": "2026.11.02 ~ 2026.11.30",
-    "is_international": 1,
-    "region_category": "일본",
-    "destinations": "일본 전역",
-    "status": "ING",
-    "is_featured": 1,
-    "view_count": 0,
-    "created_at": "2026-11-02T12:05:46.140418+09:00",
-    "updated_at": "2026-11-30T08:27:12.641471+09:00"
+    "updated_at": "2026-12-01T01:21:57.087174+09:00"
   },
   {
     "id": "tway_2637",
