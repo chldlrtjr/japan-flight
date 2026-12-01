@@ -1,5 +1,26 @@
 [
   {
+    "id": "tway_2654",
+    "airline": "티웨이항공",
+    "airline_code": "TWAY",
+    "title": "2026 연말 선물전",
+    "subtitle": "설레는 연말, 더 설레는 가격",
+    "badge_text": "특가 프로모션",
+    "detail_url": "https://www.trinityairways.com/app/promotion/event/retrieve/1GTvMCMWpK59iKJSAeJFFg==/being/n",
+    "image_url": "https://contents-image.trinityairways.com/contents/2026/1126/3f445e1d-f0af-49fa-9539-9ece57b7fba9.png",
+    "promo_start": "2026-12-01",
+    "promo_end": "2026-12-13",
+    "travel_period": "2026-12-01 ~ 2026-12-13",
+    "is_international": 1,
+    "region_category": "일본",
+    "destinations": "도쿄, 나리타, 오사카, 간사이, 후쿠오카, 삿포로, 나고야, 오키나와, 구마모토, 사가, 고베",
+    "status": "ING",
+    "is_featured": 1,
+    "view_count": 0,
+    "created_at": "2026-12-01T16:24:40.777813+09:00",
+    "updated_at": "2026-12-01T16:24:40.777813+09:00"
+  },
+  {
     "id": "jeju_0000004506",
     "airline": "제주항공",
     "airline_code": "JEJU",
@@ -18,7 +39,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-30T13:53:46.685168+09:00",
-    "updated_at": "2026-12-01T01:21:52.006375+09:00"
+    "updated_at": "2026-12-01T16:24:37.387499+09:00"
   },
   {
     "id": "tway_2644",
@@ -39,7 +60,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-23T12:19:47.914363+09:00",
-    "updated_at": "2026-12-01T01:21:57.079548+09:00"
+    "updated_at": "2026-12-01T16:24:41.498892+09:00"
   },
   {
     "id": "jeju_0000004448",
@@ -60,7 +81,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-23T12:19:42.012742+09:00",
-    "updated_at": "2026-12-01T01:21:52.009577+09:00"
+    "updated_at": "2026-12-01T16:24:37.390760+09:00"
   },
   {
     "id": "tway_2636",
@@ -81,7 +102,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-12T13:42:44.019404+09:00",
-    "updated_at": "2026-12-01T01:21:57.087174+09:00"
+    "updated_at": "2026-12-01T16:24:41.500519+09:00"
   },
   {
     "id": "tway_2637",
