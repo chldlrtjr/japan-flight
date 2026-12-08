@@ -18,7 +18,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-12-02T14:08:18.663029+09:00",
-    "updated_at": "2026-12-07T19:40:37.638460+09:00"
+    "updated_at": "2026-12-08T09:08:28.289049+09:00"
   },
   {
     "id": "tway_2654",
@@ -39,28 +39,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-12-01T16:24:40.777813+09:00",
-    "updated_at": "2026-12-07T19:40:41.969107+09:00"
-  },
-  {
-    "id": "jeju_0000004506",
-    "airline": "제주항공",
-    "airline_code": "JEJU",
-    "title": "겨울 홋카이도 2색 도시 특가",
-    "subtitle": "삿포로,.하코다테 최대 15% 할인",
-    "badge_text": "삿포로,.하코다테 최대 15% 할인",
-    "detail_url": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004506",
-    "image_url": "https://static.jejuair.net/cms/images/event_scrn/20261125174952217.jpg",
-    "promo_start": "2026-11-30",
-    "promo_end": "2026-12-07",
-    "travel_period": "2026.11.30 ~ 2026.12.07",
-    "is_international": 1,
-    "region_category": "일본",
-    "destinations": "삿포로, 홋카이도, 하코다테",
-    "status": "ING",
-    "is_featured": 1,
-    "view_count": 0,
-    "created_at": "2026-11-30T13:53:46.685168+09:00",
-    "updated_at": "2026-12-07T10:33:59.132096+09:00"
+    "updated_at": "2026-12-08T09:08:32.035616+09:00"
   },
   {
     "id": "tway_2636",
@@ -81,7 +60,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-12T13:42:44.019404+09:00",
-    "updated_at": "2026-12-07T19:40:41.987126+09:00"
+    "updated_at": "2026-12-08T09:08:32.037714+09:00"
   },
   {
     "id": "tway_2637",
