@@ -1,26 +1,5 @@
 [
   {
-    "id": "jeju_0000004501",
-    "airline": "제주항공",
-    "airline_code": "JEJU",
-    "title": "시즈오카 & 도쿄 한 번에 특가",
-    "subtitle": "이번 겨울 여행은 여기다!",
-    "badge_text": "이번 겨울 여행은 여기다!",
-    "detail_url": "https://www.jejuair.net/ko/event/eventDetail.do?eventNo=0000004501",
-    "image_url": "https://static.jejuair.net/cms/images/event_scrn/20261130151717366.jpg",
-    "promo_start": "2026-12-02",
-    "promo_end": "2026-12-08",
-    "travel_period": "2026.12.02 ~ 2026.12.08",
-    "is_international": 1,
-    "region_category": "일본",
-    "destinations": "도쿄, 시즈오카",
-    "status": "ING",
-    "is_featured": 1,
-    "view_count": 0,
-    "created_at": "2026-12-02T14:08:18.663029+09:00",
-    "updated_at": "2026-12-08T09:08:28.289049+09:00"
-  },
-  {
     "id": "tway_2654",
     "airline": "티웨이항공",
     "airline_code": "TWAY",
@@ -39,7 +18,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-12-01T16:24:40.777813+09:00",
-    "updated_at": "2026-12-08T20:26:46.713186+09:00"
+    "updated_at": "2026-12-09T07:43:43.738810+09:00"
   },
   {
     "id": "tway_2636",
@@ -60,7 +39,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-12T13:42:44.019404+09:00",
-    "updated_at": "2026-12-08T20:26:46.775496+09:00"
+    "updated_at": "2026-12-09T07:43:43.740740+09:00"
   },
   {
     "id": "tway_2637",
