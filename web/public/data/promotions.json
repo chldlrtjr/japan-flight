@@ -1,5 +1,26 @@
 [
   {
+    "id": "tway_2433",
+    "airline": "티웨이항공",
+    "airline_code": "TWAY",
+    "title": "국제선 얼리버드 특가",
+    "subtitle": "2027년 여행, 미리 준비하고 최대 14% 추가 할인",
+    "badge_text": "얼리버드",
+    "detail_url": "https://www.trinityairways.com/app/promotion/event/retrieve/lpJCX4P079MqpkYQZ_4Nuw==/being/n",
+    "image_url": "https://contents-image.trinityairways.com/contents/2026/1207/9c4279f1-ed43-4230-b675-288f7cb93333.png",
+    "promo_start": "2026-12-10",
+    "promo_end": "2026-12-20",
+    "travel_period": "2026-12-10 ~ 2026-12-20",
+    "is_international": 1,
+    "region_category": "일본",
+    "destinations": "도쿄, 나리타, 오사카, 간사이, 후쿠오카, 삿포로, 나고야, 오키나와, 구마모토, 사가, 고베",
+    "status": "ING",
+    "is_featured": 1,
+    "view_count": 0,
+    "created_at": "2026-12-10T19:55:48.017100+09:00",
+    "updated_at": "2026-12-10T19:55:48.017100+09:00"
+  },
+  {
     "id": "tway_2654",
     "airline": "티웨이항공",
     "airline_code": "TWAY",
@@ -18,7 +39,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-12-01T16:24:40.777813+09:00",
-    "updated_at": "2026-12-10T07:52:54.481374+09:00"
+    "updated_at": "2026-12-10T19:55:48.019137+09:00"
   },
   {
     "id": "tway_2636",
@@ -39,7 +60,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-12T13:42:44.019404+09:00",
-    "updated_at": "2026-12-10T07:52:54.483544+09:00"
+    "updated_at": "2026-12-10T19:55:48.020531+09:00"
   },
   {
     "id": "tway_2637",
