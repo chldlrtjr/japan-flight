@@ -1,5 +1,37 @@
 [
   {
+    "id": "news_d8dd8ab768cc482f4b3bede819509c9d",
+    "title": "대한항공, 29% 낮춘 운임등급 신설…스케줄·노선 재조정",
+    "summary": "대한항공은 이와 함께 중단거리 노선의 상시 특가·얼리버드 프로모션을 확대해 하위 할인 운임 비중을... 독일 프랑크푸르트와 이탈리아 로마·밀라노 등을 매일 운항하는 등 주요 노선의 운항 횟수도 늘렸고, 일본...",
+    "source": "SBS Biz",
+    "link": "https://biz.sbs.co.kr/article_hub/20000355067?division=NAVER",
+    "published_at": "2026-12-26",
+    "airline": "대한항공",
+    "is_japan": 1,
+    "japan_cities": "일본 전역",
+    "region_category": "일본",
+    "created_at": "2026-12-26T15:52:51.853439+09:00",
+    "promo_status": "ACTIVE",
+    "promo_period_desc": "실시간 진행중",
+    "promo_end": null
+  },
+  {
+    "id": "news_7213e4157ecfd5a46fe9bce377e4004b",
+    "title": "\"운임 낮추고 노선 넓힌다\"…통합 대한항공, 글로벌 경쟁력·고객 편익...",
+    "summary": "저렴한 항공권을 선택할 수 있게 됐다. 중단거리 노선의 상시 특가와 얼리버드 프로모션도 확대했다. 이달... 독일 프랑크푸르트와 이탈리아 로마·밀라노 등 주요 유럽 노선은 매일 운항 체계를 갖추고, 일본 히로시마와...",
+    "source": "직썰",
+    "link": "https://www.ziksir.com/news/articleView.html?idxno=158516",
+    "published_at": "2026-12-26",
+    "airline": "대한항공",
+    "is_japan": 1,
+    "japan_cities": "일본 전역",
+    "region_category": "일본",
+    "created_at": "2026-12-26T15:52:51.851168+09:00",
+    "promo_status": "ACTIVE",
+    "promo_period_desc": "실시간 진행중",
+    "promo_end": null
+  },
+  {
     "id": "news_5575278d6b21195f21d21abd51115847",
     "title": "대한항공, 29% 낮춘 운임등급 신설…중복 스케줄↓·주요노선↑",
     "summary": "실제로 대한항공은 2006년(일본·중국·동남아 등 중단거리)과 2010년(미주·구주·대양주 등 장거리) 이후 현재까지 전 노선의 일반석 운임 상한을 동결했다. 통상 항공권 운임은 구매 조건, 잔여 좌석 등에 따라 달라질 수...",
