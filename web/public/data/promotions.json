@@ -1,5 +1,26 @@
 [
   {
+    "id": "tway_2673",
+    "airline": "티웨이항공",
+    "airline_code": "TWAY",
+    "title": "일본 사가 탑승객 혜택",
+    "subtitle": "사가 WELCOME PICK 확인하고 선물 꼭 받아가세요.",
+    "badge_text": "특가 프로모션",
+    "detail_url": "https://www.trinityairways.com/app/promotion/event/retrieve/N_rPyoiDfO0GNi0ujm9iaw==/being/n",
+    "image_url": "https://contents-image.trinityairways.com/contents/2026/1223/1b4e43ff-490c-4ac0-978d-1bc14bbf625c.png",
+    "promo_start": "2026-12-28",
+    "promo_end": "2027-02-28",
+    "travel_period": "2026-12-28 ~ 2027-02-28",
+    "is_international": 1,
+    "region_category": "일본",
+    "destinations": "사가",
+    "status": "ING",
+    "is_featured": 1,
+    "view_count": 0,
+    "created_at": "2026-12-28T10:47:17.046093+09:00",
+    "updated_at": "2026-12-28T10:47:17.046093+09:00"
+  },
+  {
     "id": "tway_2664",
     "airline": "티웨이항공",
     "airline_code": "TWAY",
@@ -18,7 +39,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-12-20T10:31:40.319403+09:00",
-    "updated_at": "2026-12-28T06:10:13.232948+09:00"
+    "updated_at": "2026-12-28T10:47:18.176198+09:00"
   },
   {
     "id": "tway_2636",
@@ -39,7 +60,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-12T13:42:44.019404+09:00",
-    "updated_at": "2026-12-28T06:10:13.235906+09:00"
+    "updated_at": "2026-12-28T10:47:18.179417+09:00"
   },
   {
     "id": "tway_2637",
