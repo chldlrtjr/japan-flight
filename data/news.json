@@ -622,53 +622,5 @@
     "promo_status": "ACTIVE",
     "promo_period_desc": "10~12월 출발 특가",
     "promo_end": null
-  },
-  {
-    "id": "news_de1e5200aa5f50c483a50044e364201e",
-    "title": "항공업계, 연말연시·내년 여행객 잡기 나서...\"무료 항공권부터 일본행...",
-    "summary": "선정된 고객에게는 브랜드 스티커 7종으로 구성된 웰컴 스티커팩과 전용 항공권 할인쿠폰 등을 제공할 예정이다. 에어서울, 크리스마스엔 다카마쓰로…8만원대 특가에 수하물·현지 선물까지 에어서울은 일본 소도시...",
-    "source": "투어코리아",
-    "link": "https://www.tournews21.com/news/articleView.html?idxno=150377",
-    "published_at": "2026-12-14",
-    "airline": "일본 노선 항공사",
-    "is_japan": 1,
-    "japan_cities": "일본 전역",
-    "region_category": "일본",
-    "created_at": "2026-12-15T11:59:22.129231+09:00",
-    "promo_status": "UPCOMING",
-    "promo_period_desc": "연말·연초 출발 특가",
-    "promo_end": null
-  },
-  {
-    "id": "news_b09374d36583b1443f3ac7d031c006a3",
-    "title": "여기어때, 일본 소도시 여행 공략…돗토리현 숙박·항공 할인",
-    "summary": "요나고에서는 숙박비를 최대 7만5000원, 그 외 지역에서는 최대 10만원 할인받을 수 있으며 항공권 예약에도 별도 혜택이 적용된다. 여기어때는 일본 돗토리현과 공동으로 여행 할인 프로모션을 운영한다고 14일 밝혔다....",
-    "source": "더파워",
-    "link": "https://www.thepowernews.co.kr/view.php?ud=202612141023395483de3f0aa1be_7",
-    "published_at": "2026-12-14",
-    "airline": "일본 노선 항공사",
-    "is_japan": 1,
-    "japan_cities": "일본 전역",
-    "region_category": "일본",
-    "created_at": "2026-12-14T15:53:08.117656+09:00",
-    "promo_status": "ACTIVE",
-    "promo_period_desc": "실시간 진행중",
-    "promo_end": null
-  },
-  {
-    "id": "news_a3649c7dac7712c2658dec5decd99453",
-    "title": "내년 여행 항공권 미리 산다…트리니티항공 국제선 얼리버드 프로모션",
-    "summary": "국제선 항공권을 할인하는 '국제선 얼리버드 프로모션'을 연다. 예매할 때 할인코드 'DEC26'을 넣으면 노선과 탑승 기간, 운임 종류에 따라 최대 14% 할인받을 수 있다. 대상은 일본과 동남아, 중화권, 호주, 유럽, 미주 등...",
-    "source": "digitalchosun.dizzo.com",
-    "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/14/2026121480063.html",
-    "published_at": "2026-12-14",
-    "airline": "티웨이항공",
-    "is_japan": 1,
-    "japan_cities": "일본 전역",
-    "region_category": "일본",
-    "created_at": "2026-12-14T15:53:08.116224+09:00",
-    "promo_status": "ACTIVE",
-    "promo_period_desc": "실시간 진행중",
-    "promo_end": null
   }
 ]
