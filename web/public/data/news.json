@@ -670,37 +670,5 @@
     "promo_status": "ACTIVE",
     "promo_period_desc": "겨울·온천 시즌 특가",
     "promo_end": null
-  },
-  {
-    "id": "news_12324d640536dcd111103cf22656263e",
-    "title": "마이리얼트립, 일본 소도시 여행 수요 잡는다…마쓰야마 항공권 발권 인...",
-    "summary": "마이리얼트립이 일본 시코쿠 에히메현 여행 프로모션을 진행한다. (자료 제공: 마이리얼트립) 이번 프로모션은 인천과 부산에서 출발하는 마쓰야마 직항 항공권과 에히메현 내 숙박 상품을 대상으로 한다. 항공권 예약 시...",
-    "source": "벤처스퀘어",
-    "link": "https://www.venturesquare.net/1137970/",
-    "published_at": "2026-12-16",
-    "airline": "일본 노선 항공사",
-    "is_japan": 1,
-    "japan_cities": "마쓰야마",
-    "region_category": "일본",
-    "created_at": "2026-12-17T04:50:20.403258+09:00",
-    "promo_status": "ACTIVE",
-    "promo_period_desc": "실시간 진행중",
-    "promo_end": null
-  },
-  {
-    "id": "news_11013d2b54a63f2b226060befdac0afd",
-    "title": "올겨울 지방발부터 내년 가을 장거리까지…트리니티항공, ‘투트랙’ 특...",
-    "summary": "통해 일본·동남아·중화권 등 단거리는 물론 호주·유럽·미주 등 중장거리 주요 해외 노선 항공권을 할인... 공식 홈페이지 신규 가입 고객에게는 웰컴 쿠폰팩을 지급하며, 발권 수수료 면제와 특가 알림, 회원 전용...",
-    "source": "에너지경제신문",
-    "link": "https://www.ekn.kr/web/view.php?key=20261216028453890",
-    "published_at": "2026-12-16",
-    "airline": "티웨이항공",
-    "is_japan": 1,
-    "japan_cities": "일본 전역",
-    "region_category": "일본",
-    "created_at": "2026-12-16T19:01:44.878991+09:00",
-    "promo_status": "ACTIVE",
-    "promo_period_desc": "가을·겨울 시즌 특가",
-    "promo_end": null
   }
 ]
