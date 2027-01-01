@@ -1,5 +1,26 @@
 [
   {
+    "id": "tway_2677",
+    "airline": "티웨이항공",
+    "airline_code": "TWAY",
+    "title": "2027년 새해 여행 혜택",
+    "subtitle": "올해 첫 프로모션, 최대 15% 할인!",
+    "badge_text": "특가 프로모션",
+    "detail_url": "https://www.trinityairways.com/app/promotion/event/retrieve/O0nexWm3JkXHP7sH9yCi1g==/being/n",
+    "image_url": "https://contents-image.trinityairways.com/contents/2026/1230/47a0b1b2-d279-437f-8f60-f7db14e57fb6.png",
+    "promo_start": "2027-01-01",
+    "promo_end": "2027-01-13",
+    "travel_period": "2027-01-01 ~ 2027-01-13",
+    "is_international": 1,
+    "region_category": "일본",
+    "destinations": "도쿄, 오사카, 후쿠오카, 삿포로, 나고야, 오키나와, 구마모토, 사가, 고베",
+    "status": "ING",
+    "is_featured": 1,
+    "view_count": 0,
+    "created_at": "2027-01-01T12:23:01.236247+09:00",
+    "updated_at": "2027-01-01T12:23:01.236247+09:00"
+  },
+  {
     "id": "tway_2673",
     "airline": "티웨이항공",
     "airline_code": "TWAY",
@@ -18,7 +39,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-12-28T10:47:17.046093+09:00",
-    "updated_at": "2027-01-01T07:23:22.258039+09:00"
+    "updated_at": "2027-01-01T12:23:02.567004+09:00"
   },
   {
     "id": "tway_2636",
@@ -39,7 +60,7 @@
     "is_featured": 1,
     "view_count": 0,
     "created_at": "2026-11-12T13:42:44.019404+09:00",
-    "updated_at": "2027-01-01T07:23:22.290883+09:00"
+    "updated_at": "2027-01-01T12:23:02.568729+09:00"
   },
   {
     "id": "tway_2637",

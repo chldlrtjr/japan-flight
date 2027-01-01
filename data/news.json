@@ -654,37 +654,5 @@
     "promo_status": "ACTIVE",
     "promo_period_desc": "연말·연초 출발 특가",
     "promo_end": null
-  },
-  {
-    "id": "news_7c25078cfa067a80aafa7183dc8bc4fe",
-    "title": "'하늘의 공룡' 통합 대한항공 출범이 달갑지 만은 않은 이유",
-    "summary": "물가상승률을 초과하는 직접 인상은 막을 수 있을지 몰라도, 특가 좌석 축소나 프로모션 폐지 같은 우회적... 이스타항공은 2년간 공들여 키워 온 일본 도쿠시마 정기 노선에 대해 대한항공이 내년 부정기 노선 투입을...",
-    "source": "논객닷컴",
-    "link": "http://www.nongaek.com/news/articleView.html?idxno=97902",
-    "published_at": "2026-12-17",
-    "airline": "대한항공",
-    "is_japan": 1,
-    "japan_cities": "일본 전역",
-    "region_category": "일본",
-    "created_at": "2026-12-17T10:13:46.307126+09:00",
-    "promo_status": "ACTIVE",
-    "promo_period_desc": "실시간 진행중",
-    "promo_end": null
-  },
-  {
-    "id": "news_8139c387f8efd7dc57a591a65e480601",
-    "title": "[MZ컨슈머] 얼리버드·크리스마스 특가…항공사 연말 할인 경쟁",
-    "summary": "특가 항공권에도 위탁수하물 15㎏을 기본으로 포함한다. 에어서울은 이달 말까지 겨울 시즌 세일을 열고... 오는 31일까지 홈페이지와 모바일 앱에서 예약하는 고객에게 오카야마·히로시마 등 일본 소도시 노선 10...",
-    "source": "컨슈머타임스(Consumertimes)",
-    "link": "https://www.cstimes.com/news/articleView.html?idxno=732218",
-    "published_at": "2026-12-17",
-    "airline": "일본 노선 항공사",
-    "is_japan": 1,
-    "japan_cities": "일본 전역",
-    "region_category": "일본",
-    "created_at": "2026-12-17T10:13:46.305701+09:00",
-    "promo_status": "ACTIVE",
-    "promo_period_desc": "겨울·온천 시즌 특가",
-    "promo_end": null
   }
 ]
